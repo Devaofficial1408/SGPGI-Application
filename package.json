@@ -1,0 +1,29 @@
+{
+  "name": "sgpgims-tracking-system",
+  "version": "1.0.0",
+  "description": "SGPGIMS Engineering File & Document Tracking System",
+  "main": "server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-deps": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "heroku-postbuild": "cd frontend && npm install && npm run build"
+  },
+  "dependencies": {
+    "concurrently": "^7.6.0"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "keywords": [
+    "sgpgims",
+    "file-tracking",
+    "document-management",
+    "engineering",
+    "government"
+  ],
+  "author": "SGPGIMS",
+  "license": "MIT"
+}
